@@ -1,0 +1,6 @@
+{
+  "name": "Abbeys High Report App",
+  "description": "A comprehensive report management dashboard for Abbeys High (Form 1 to 6, Checkpoint/IGCSE/A-Level). Allows teachers to manage classes/subjects, auto-calculate monthly vs termly reports (papers averaged or continuous), record student marks, and export professional reports in CSV and PDF formats.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
